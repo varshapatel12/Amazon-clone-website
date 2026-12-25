@@ -1,0 +1,407 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+/* Navbar ------- amazon logo*/
+.navbar{
+    height: 60px;
+    min-height: 60px;
+    background-color: #00453E;
+    color: white;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+.nav-logo{
+    height: 50px;
+    width: 100px;
+    font: 14px;
+    margin: 1px;
+    padding: 1px 8px 0px 6px;
+   
+}
+.logo{
+   
+    background-image: url("Amazon-Logo-PNG.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    filter: brightness(0) invert(1);
+     height: 50px;
+    width: 100%;
+    
+}
+.border{
+    border: 2px solid transparent;
+}
+.border:hover{
+    border: 2px solid white;
+}
+
+/* #address or logo section */
+ /* .nav-address{
+    height: 50px;
+    width: 90px;
+} */
+ .nav-loco{
+    display: flex;
+
+ }
+.deli{
+    height: 14px;
+    width: 60px;
+    font-size: 12px;
+    color: #CCCCCC;
+    margin-left: 19px;
+}
+.india{
+    height: 1rem;
+}
+
+/* #search box designing */
+.nav-search{         /*  -----changing------ */
+    height: 60px;
+     /*width: 750px; */
+    display: flex;
+    padding: 10px 4px 10px 4px;
+    flex: 1;
+    min-width: 240px;
+    max-width: 750px;
+    
+    
+}
+.nav-selection{
+    width: 50px;
+    background-color: #d6dede;
+    text-align: center;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+.search-icon{
+    
+    width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: purple;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    
+}
+.nav-input{     /*---------changes------*/
+    /* width: 700px; */
+    flex: 1;
+    min-width: 0;
+}
+
+/* ------country icon design---------- */
+.nav-country{
+    height: 55px;
+    width: 69px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+}
+.country-icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.EN{
+    background-color: transparent;
+    border: none;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+ /* <!-- --------hello sign in box design----------- */
+
+ .nav-signIn{
+    height: 50px;
+    width: 120px;
+    padding-top: 15px;  
+ }
+
+ .sign{
+    height: 14px;
+    width: 80px;
+    color: #FFFFFF;
+    font-size: 12px;   
+ }
+
+ .account{
+    height: 15px;
+    width: 120px;
+    font-size: 14px;
+    font-weight: bold;
+ }
+ .list{
+    background-color: transparent;
+    border: none;
+    color: #FFFFFF;
+    font-weight: bold;
+    
+ }
+
+ /* <!-- ----------Return and order box design------------ --> */
+ .nav-orderReturn{
+    height: 50px;
+    width: 80px;
+ }
+ .nav-return{
+    height: 14px;
+    width: 75px;
+    font-size: 12px;
+    color: #FFFFFF;
+    margin-top: 9px;
+ }
+ .nav-order{
+    height: 15px;
+    width: 70px;
+    font-size: 14px;
+    font-weight: bold;
+ }
+
+ /* <!-- ----------Add to cart box------------ --> */
+ .nav-cartBox{
+    height: 50px;
+    width: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+ .card-icon{
+    font-size: 28px;
+ }
+ .cartName{
+    font-weight: bold;
+    margin-top: 10px;
+ }
+
+ /* ------------navBar2 All selection box--------- */
+ .navbar2{
+    height: 40px;
+    width: 100%;
+    background-color: rgb(25,88,81);
+    color: white;
+    display: flex; 
+    align-items: center; 
+    padding-left: 15px;
+
+ }
+ /* ---------menu section box design----------*/
+ .nav2-all{
+   
+    display: flex;
+     border: 2px solid transparent;
+ }
+ .all-icon{
+    height: 14px;
+    width: 17px;
+ }
+ .allName{
+    height: 12px;
+    width: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-left: 3px;
+    margin-right: 20px;
+    
+ }
+
+ .panel2-opt p{
+    display: inline;
+    padding-right: 20px;
+    
+ }
+ .border:hover{
+    border: 2px solid white;
+ }
+
+ /* --------main content design------*/
+ .main-container{
+    margin-top: 10px;
+    margin-top: 10px;
+    /* display: flex;
+    flex-wrap: wrap; 
+    justify-content: space-evenly; 
+    row-gap: 20px; */
+    display: grid;
+    gap: 13px;
+    grid-template-columns: repeat(5 , 1fr);
+ }
+ .box{
+    height: 500px;
+    /* width: 19%; */
+    flex-basis: 19%;
+    background-size: cover;
+     border-radius: 15px;
+ }
+  .box1{
+    /* height: 430px;
+    width: 300px;  */
+    background-image: url(box1.avif);
+    background-size: cover;
+     border-radius: 15px;
+ } 
+ .text{
+    height: 60px;
+    width: 90%;
+    color: white;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    font-family: Arial, sans-serif;
+    padding-left:10px;
+    padding-top:15px;
+    font-size: 30px;
+ }
+ .sub-text{
+    height: 45px;
+    width: 60%;
+    color: white;
+    padding-left:10px;
+    padding-top:40px;
+
+ }
+ .box2{
+    /* height:  430px;
+   width: 300px; */
+    background-image: url(box2.avif);
+    background-size: cover;
+     border-radius: 15px;
+ }
+ .box3{
+    /* height: 430px;
+    width: 300px; */
+    background-image: url(box3.avif);
+    background-size: cover;
+     border-radius: 15px;
+ }
+ .box4{
+    /* height: 430px;
+    width: 300px; */
+    background-image: url(box4.avif);
+    background-size: cover;
+     border-radius: 15px;
+ }
+  .box5{
+    /* height: 400px;
+    width: 300px; */
+    background-image: url(box5..avif);
+    background-size: cover;
+     border-radius: 15px;
+ } 
+ /* .box6{
+   background-image: url(https://m.media-amazon.com/images/I/61UhC1tkr5L._AC_AIweblab1431263,T1_FMavif_SF1282.5,2052_QL54_.jpg?aicid=homepage-single-creative-card);
+    background-size: cover;
+     border-radius: 15px;  
+ }
+ .box7{
+    background-image: url(https://m.media-amazon.com/images/I/71aQk6afz9L._AC_AIweblab1431263,T1_FMavif_SF1224,1959_QL54_.jpg?aicid=homepage-single-creative-card);
+     background-size: cover;
+     border-radius: 15px;  
+ }
+ .box8{
+    background-image: url(https://m.media-amazon.com/images/I/61Ftu0QFmDL._AC_AIweblab1431263,T1_FMavif_SF1282.5,2052_QL54_.jpg?aicid=homepage-single-creative-card);
+    background-size: cover;
+     border-radius: 15px;  
+ }
+ .box9{
+    background-image: url(https://m.media-amazon.com/images/I/81n8Wldgd9L.jpg);
+    background-size: cover;
+     border-radius: 15px;  
+ }
+ .box10{
+    background-image: url(https://tse4.mm.bing.net/th/id/OIP.mWr2E804FJsHFxvB1aM6KAHaHa?r=0&pid=Api&h=220&P=0);
+    background-size: cover;
+     border-radius: 15px;  
+ } */
+
+ /*---------four in one box model design--------*/
+ .main-container2{
+    
+     margin-top: 10px;    
+     display: flex; 
+    justify-content: space-evenly;
+    
+ }
+ .box-container{
+     height: 450px;
+   width:340px; 
+    border: 1px solid black;
+    border-radius: 15px;
+    padding: 12px;
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: space-evenly;
+ }
+ .img-box{
+   height: 205px;
+    width: 145px; 
+   
+   padding-bottom: 10px;
+   padding-top: 10px;
+ }
+ .img{
+    /* height: 156px;
+    width: 156px; */
+    width: 100%;
+    height: 140px;
+    background-size: cover;
+    border-radius: 15px;
+    
+ }
+ .bold-text{
+    height: 24px;
+    width: 289px;
+     align-items: left;
+     font-size: 25px;
+     font-weight: bolder;
+     padding: none;
+ }
+ .img-name{
+    padding-top: 10px;
+ }
+
+ /*--------footer bar design-------*/
+    .footer-bar{
+       min-height: 140px;
+        width: 100%;
+        background-color: rgba(14, 11, 11, 0.863);
+        margin-top: 15px;
+       padding-bottom: 20px;   /*------ */
+        color: white;
+    }
+    .footer-option{
+        height: 56px;
+        width: 100%;
+        
+
+    }
+    .option{
+        text-align: center;
+        padding-top: 30px;
+
+    }
+    .option p{
+        display: inline;
+        margin: 30px;
+        font-size: 14px;
+    }
+    .privacy{
+        
+        text-align: center;
+        padding-top: 15px;
+        font-size: 14px;
+    }
+    .copyright{
+       text-align: center;
+       margin-top: 55px;
+       font-size: 12px;
+    }
