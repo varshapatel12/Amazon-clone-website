@@ -34,9 +34,3 @@ This project was created to improve my frontend development skills and gain prac
 Author
 
 Varsha Patel
-
-Future Improvements
-
-- Add JavaScript functionality
-- Improve UI and user experience
-- Add interactive features
